@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h1>Login Page</h1>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name">
+    <br><br>
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password">
+
+    <button id="btn">Login</button>
+</body>
+<script>
+    let btn=document.getElementById("btn");
+    btn.addEventListener("click",()=>{
+        let name=document.getElementById("name").value;
+        let password=document.getElementById("password").value;
+
+        let obj={name,password};
+        fetch("/login",{method:"post",headers:{"Content-Type":"application/json"},body:JSON.stringify(obj)})
+        .then((response)=>{
+            return response.json();
+        })
+        .then((data)=>{
+            console.log(data);
+        })
+    })
+</script>
+
+</html>

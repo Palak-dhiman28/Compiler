@@ -1,0 +1,100 @@
+body{
+    background-image: url(https://marketplace.canva.com/EAF94JoFhlk/1/0/1600w/canva-colorful-pastel-flower-illustration-desktop-wallpaper-GyLQ4rd9Hig.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    font-size: 40px;
+    color:rgb(110, 65, 5);
+    text-align: center;
+    background-color: rgb(211, 195, 197);
+    max-width: 1200px;
+    width:40%;
+    margin: auto;
+    border-radius: 15px;
+}
+h2{
+    margin-left: 30px;
+    font-size: 30px;
+    color:rgb(110, 65, 5);
+    margin-top: 50px;
+    cursor: pointer;
+}
+#add_btn{
+    margin-top: 60px;
+    margin-left: 40px;
+    height:30px;
+    width:60px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+#add_btn:hover{
+    box-shadow: 1px 10px 70px burlywood;
+}
+#container1{
+    height: 200px;
+    width:360px;
+    margin-top: 10px;
+    margin-left: 50px;
+    position: absolute;
+    border-radius: 20px;
+    border: 8px solid white;
+}
+#container1:hover{
+    box-shadow:1px 1px 50px rgb(110, 65, 5) ;
+}
+#input{
+    margin-left: 23px;
+    height: 34px;
+    width:250px;
+    font-size: 15px;
+    margin-top: 40px;
+    padding-left: 9px;
+    border-radius: 20px;
+}
+#container1:hover{
+    box-shadow: 1px 1px 50px rgb(110, 65, 5);
+}
+#container2{
+    position: absolute;
+    height: 400px;
+    width: 450px;
+    overflow: auto;
+    margin-left: 620px;
+    display: none;
+    
+}
+#container2:hover{
+    box-shadow: 1px 1px 50px rgb(110, 65, 5);;
+}
+#check{
+    margin-left: 60px;
+    height:30px;
+    width:150px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+#check:hover{
+    box-shadow: 1px 10px 70px burlywood;
+}
+#li{
+    color:rgb(110, 65, 5) ;
+    font-size: 29px;
+    font-weight: 20px;
+}
+#remove{
+    height: 20px;
+    width: 20px;
+    display: inline-block;
+    margin-left: 190px;
+    position: absolute;
+    cursor: pointer;
+}
+#edit{
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    display: inline-block;
+    margin-left: 220px;
+    cursor: pointer;
+}

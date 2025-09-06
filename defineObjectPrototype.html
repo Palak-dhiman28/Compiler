@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student ={
+            Name:"Palak",
+            Rollno: 48,
+            Course:"BCA",
+        };
+        console.log(student);
+
+        let student2 = {
+            Name:"Nancy",
+            Rollno: 47,
+            Course:"BCA",
+        };
+        console.log(student2);
+
+
+        let ob=Object.create(student);
+        console.log(ob);
+
+        ob.firstname = "TRPy";
+    </script>
+</body>
+</html>

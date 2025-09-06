@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POST</title>
+</head>
+<body>
+    <button id="btn">GET</button>
+    <button id="btn2">POST</button>
+    <script>
+        //Get method
+        let btn=document.getElementById("btn");
+        let url='https://jsonplaceholder.typicode.com/todos/1';
+        btn.addEventListener("click",function(){
+            let xhr=new XMLHttpRequest();
+            xhr.open("GET",url);
+            xhr.send();
+            xhr.onreadystatechange=()=>{
+                console.log(xhr.responseText);
+            }
+        })
+
+        //Post method
+        let btn2=document.getElementById("btn2");
+        let url1='https://jsonplaceholder.typicode.com/posts';
+        let xhr1;
+        btn2.addEventListener("click",function(){
+            let xhr2=new XMLHttpRequest();
+            xhr2.open("POST",url1);
+            xhr2.send(JSON.stringify({
+                "userId":48,
+                "id":23,
+                "title":"nancy",
+                "completed":true,
+            }))
+            xhr2.onreadystatechange=()=>
+            {
+                console.log(xhr2.responseText);
+            }
+        })
+    </script>
+</body>
+</html>

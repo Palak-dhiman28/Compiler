@@ -1,0 +1,48 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int n;
+    int user_arr=1;
+    printf("Enter the size of array : ");
+    scanf("%d",&n);
+    int new_arr[user_arr];
+    int arr[n];
+    int *ptr=NULL;
+    ptr=(int*)malloc(user_arr*sizeof(int));
+    if(ptr==NULL)
+    {
+        printf("Memory Allocation Failed");
+    }
+    else
+    {
+        printf("Memory allocated\n");
+    }
+    printf("Enter Elements Of array\n");
+    for(int i=0;i<n;i++)
+    {
+        scanf("%d",&arr[i]);
+    }
+    
+    for(int i=0;i<n;i++)
+    {
+        int product=1;
+        for(int j=0;j<n;j++)
+        {
+            if(j==i+1)
+            continue;
+            else
+            product=product*arr[j];
+        }
+        ptr[i]=product;
+        ptr=(int*)realloc(ptr,user_arr+1);
+    }
+    for(int i=0;i<n;i++)
+    {
+        printf("%d",ptr[i]);
+    }
+    
+
+    return 0;
+}

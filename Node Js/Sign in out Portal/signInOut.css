@@ -1,0 +1,117 @@
+body{
+    background-color:#9b8294;
+   
+}
+#container{
+    height: 500px;
+    width:400px;
+    border:2px solid white;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 10px;
+    background-color:#E2BFD9;
+}
+#container:hover{
+    box-shadow: 1px 1px 40px black;
+}
+#nav{
+    height:80px;
+    width:400px;
+
+    border-radius: 10px;
+}
+#signIn{
+    margin-top: 25px;
+    margin-left: 50px;
+    height:40px;
+    width:80px;
+    border-radius: 10px;
+}
+#signIn:hover{
+    box-shadow: 1px 1px 30px grey;
+}
+#login{
+    margin-left: 120px;
+    height:40px;
+    width:80px;
+    border-radius: 10px;
+}
+#login:hover{
+    box-shadow: 1px 1px 30px grey;
+}
+#signdiv{
+    height: 400px;
+    width:370px;
+    margin-left: 12px;
+    margin-top: 7px;
+    display: none;
+}
+#logindiv{
+    height: 400px;
+    width:370px;
+    margin-left: 12px;
+    margin-top: 7px;
+    display: none;
+}
+
+label{
+    margin-top: 20px;
+    font-size: 30px;
+    display: block;
+    margin-left: 20px;
+}
+#mail{
+    display: block;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+#mail1{
+    display: block;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+input{
+    width:250px;
+    height:25px;
+    border-radius: 10px;
+}
+input:hover{
+    box-shadow: 1px 1px 30px grey;
+}
+#password{
+    display: block;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+#password1{
+    display: block;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+#name{
+    display: block;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+#subsign{
+    margin: auto;
+    display: block;
+    margin-top: 30px;
+    height:35px;
+    width:100px;
+    border-radius: 10px;
+}
+#subsign:hover{
+    box-shadow: 1px 1px 30px grey;
+}
+#sublog{
+    margin: auto;
+    display: block;
+    margin-top: 30px;
+    height:35px;
+    width:100px;
+    border-radius: 10px;
+}
+#sublog:hover{
+    box-shadow: 1px 1px 30px grey;
+}

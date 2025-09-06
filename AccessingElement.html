@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+    <p class="para"></p>
+    <p class="para"></p>
+    <p class="para"></p>
+    </div>
+</body>
+<script>
+
+let para=document.getElementsByClassName('para');
+para[0].innerHTML="Para1";
+para[1].innerHTML="Para2";
+para[2].innerHTML="Para3";
+
+let str = " Palak";
+let str2 = " Achii ";
+let str3 = " hai ";
+
+para[0].innerHTML += str;
+para[1].innerHTML += str2;
+para[2].innerHTML += str3;
+
+</script>
+</html>

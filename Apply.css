@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: 'Poppins';
+}
+
+#logo{
+    position: absolute;
+}
+.link{
+    margin-left: 410px;
+    position: absolute;
+    margin-top: 53px;
+    font-size: 20px;
+}
+.link a{
+    text-decoration: none;
+    color: black;
+    padding:17px;
+}
+#topic{
+    height:200px;
+    width:500px;
+    margin-top: 200px;
+    margin-left: 100px;
+    position: absolute;
+}
+#topic h1{
+    font-size: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#heading2{
+    font-size:20px;
+}
+#pic{
+    height:400px;
+    width:400px;
+    position: absolute;
+    margin-top: 200px;
+    margin-left: 730px;
+}
+#box1{
+    position: absolute;
+    padding:5px;
+    height:300px;
+    width:550px;
+    border:1px solid grey;
+    margin-top: 700px;
+    margin-left: 370px;
+    border-radius: 5px;
+    background-color: rgb(240, 207, 147);
+}
+#form{
+    font-size: 30px;
+}
+#box2{
+    position: absolute;
+    height:200px;
+    width:550px;
+    border:1px solid grey;
+    margin-top: 1030px;
+    margin-left: 370px;
+    border-radius: 5px;
+    padding:8px;
+    background-color: rgb(248, 229, 194);
+}
+#box2 input{
+    height:30px;
+    width:350px;
+    margin-top: 48px;
+}
+#box2 label{
+    font-size: 35px;
+    margin-top: 19px;
+}
+#box3{
+    position: absolute;
+    height:200px;
+    width:550px;
+    border:1px solid grey;
+    margin-top: 1270px;
+    margin-left: 370px;
+    border-radius: 5px;
+    padding:8px;
+    background-color: rgb(240, 207, 147);
+}
+#box3 input{
+    height:30px;
+    width:350px;
+    margin-top: 48px;
+}
+#box3 label{
+    font-size: 35px;
+    margin-top: 19px;
+}
+#box4{
+    position: absolute;
+    height:200px;
+    width:550px;
+    border:1px solid grey;
+    margin-top: 1510px;
+    margin-left: 370px;
+    border-radius: 5px;
+    padding:8px;
+    background-color: rgb(248, 229, 194);
+}
+#box4 input{
+    height:30px;
+    width:350px;
+    margin-top: 48px;
+}
+#box4 label{
+    font-size: 35px;
+    margin-top: 19px;
+}
+#box5{
+    position: absolute;
+    height:200px;
+    width:550px;
+    border:1px solid grey;
+    margin-top: 1760px;
+    margin-left: 370px;
+    border-radius: 5px;
+    padding:8px;
+    background-color: rgb(240, 207, 147);
+}
+#box5 label{
+    font-size: 35px;
+    margin-top: 19px;
+}
+#deg{
+    height:30px;
+    width:350px;
+    margin-top: 48px;
+}
+#green{
+    position: absolute;
+    height:8px;
+    width: 175px;
+    background-color: green;
+    margin-top: 1990px;
+    margin-left: 550px;
+}
+#btn{
+    margin-top: 2025px;
+    margin-left: 580px;
+    height: 50px;
+    width:100px;
+    background-color:orangered;
+}
+
+
+
